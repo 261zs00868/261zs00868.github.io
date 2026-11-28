@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MY GAME SPACE</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #101018;
+  color: #f5f0ff;
+  font-family: sans-serif;
+  line-height: 1.8;
+}
+
+header {
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #171321;
+  border-bottom: 1px solid #49345f;
+}
+
+.logo {
+  color: #c99aff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #c99aff;
+}
+
+.hero {
+  min-height: 420px;
+  padding: 100px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 80% 30%, #49316d, transparent 35%),
+    linear-gradient(135deg, #171321, #242039);
+}
+
+.hero p {
+  color: #c99aff;
+  letter-spacing: 4px;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 6vw, 55px);
+  margin: 15px 0;
+}
+
+.hero span {
+  color: #c99aff;
+}
+
+.hero .description {
+  color: #c5bdce;
+  letter-spacing: 0;
+  font-size: 15px;
+}
+
+section {
+  padding: 75px 10%;
+}
+
+.section-title {
+  font-size: 28px;
+  color: #c99aff;
+  margin-bottom: 25px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1d1928;
+  border: 1px solid #40334e;
+  border-radius: 12px;
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #c99aff;
+}
+
+.card h3 {
+  color: #d5b2ff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #bcb4c8;
+  font-size: 14px;
+}
+
+.profile {
+  color: #c5bdce;
+  max-width: 700px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: #a66be0;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  font-size: 15px;
+}
+
+.button:hover {
+  background: #8950c5;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #898092;
+  background: #171321;
+  font-size: 13px;
+}
+
+#message {
+  color: #c99aff;
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 8px;
+  }
+
+  section {
+    padding: 55px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MY GAME SPACE</div>
+  <nav>
+    <a href="#about">ABOUT</a>
+    <a href="#games">GAMES</a>
+    <a href="#works">WORKS</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <p>WELCOME TO MY PORTFOLIO</p>
+  <h1>MY GAME <span>SPACE.</span></h1>
+  <p class="description">
+    好きなことを、好きなように。<br>
+    ゲームや制作活動を紹介するポートフォリオサイトです。
+  </p>
+  <a href="#about" class="button">サイトを見る →</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">ABOUT ME</h2>
+  <p class="profile">
+    はじめまして！<br>
+    ゲームが好きで、普段はさまざまなゲームをプレイしています。
+    特にオンラインゲームやFPSなどが好きです。
+    このサイトでは、自分の好きなことや活動について紹介します。
+  </p>
+</section>
+
+<section id="games">
+  <h2 class="section-title">FAVORITE GAMES</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Minecraft</h3>
+      <p>自由な建築や冒険が楽しめるゲーム。いろいろな遊び方が魅力です。</p>
+    </div>
+    <div class="card">
+      <h3>FPS Games</h3>
+      <p>戦略や判断力、仲間との連携が重要なゲームが好きです。</p>
+    </div>
+    <div class="card">
+      <h3>Other Games</h3>
+      <p>ジャンルを問わず、面白そうなゲームに挑戦しています。</p>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <h2 class="section-title">MY WORKS</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>WEB DESIGN</h3>
+      <p>HTML・CSS・JavaScriptを使って制作したWebサイトです。</p>
+    </div>
+    <div class="card">
+      <h3>GAME PLAY</h3>
+      <p>ゲームのプレイ記録や挑戦したことを紹介します。</p>
+    </div>
+    <div class="card">
+      <h3>CREATIVE</h3>
+      <p>これから挑戦してみたい制作活動をまとめています。</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">THANK YOU!</h2>
+  <p class="profile">
+    最後まで見ていただきありがとうございます！
+  </p>
+  <button class="button" onclick="showMessage()">
+    クリックしてみて！
+  </button>
+  <p id="message"></p>
+</section>
+
+<footer>
+  © 2026 MY GAME SPACE
+</footer>
+
+<script>
+function showMessage() {
+  document.getElementById("message").textContent =
+    "サイトを見てくれてありがとうございます！";
+}
+</script>
+
+</body>
+</html>
